@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charity Jet - Donate</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Donate to Charity Jet</h2>
+    <div class="donate-info">
+      <p>Your contribution helps us provide food, education, and healthcare to children in need.</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="number" placeholder="Donation Amount (₹)" required>
+      <button type="button">SCAN THE QR TO PAY</button>
+    </form>
+
+    <div class="qr-section">
+      <h3>Scan this QR to Donate</h3>
+      <img src="images/image.png" alt="UPI QR Code"> <!-- Replace with your QR code image -->
+      <div class="upi-id">UPI ID:hariharan900394@okaxis </div>
+      <button onclick="copyUPI(UPI ID:hariharan900394@okaxis)">Copy UPI ID</button>
+    </div>
+  </div>
+
+  <script>
+    function copyUPI() {
+      navigator.clipboard.writeText("charityjet@upi");
+      alert("UPI ID copied to clipboard!");
+    }
+  </script>
+
+</body>
+</html>
